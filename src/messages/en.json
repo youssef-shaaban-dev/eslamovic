@@ -358,10 +358,10 @@
   "contact": {
     "eyebrow": "Book Inspection or Quote",
     "title": "Contact Eslamóvić — Porcelain Installation",
-    "subtitle": "Share your project area and location, and our team will coordinate an engineering inspection and detailed installation quote.",
+    "subtitle": "Reach out directly via WhatsApp or phone to schedule an engineering site inspection and receive a tailored installation plan.",
     "directChannelsTitle": "Direct Contact Channels",
     "whatsappCardTitle": "Direct WhatsApp (Fastest Response)",
-    "whatsappCardDesc": "Send site photos or architectural plans for immediate guidance.",
+    "whatsappCardDesc": "Send site photos, tile dimensions, or architectural plans for immediate guidance.",
     "whatsappButton": "Open WhatsApp Chat",
     "callCardTitle": "Direct Phone Line",
     "callCardDesc": "Available daily for inspection scheduling and technical inquiries.",
@@ -369,31 +369,22 @@
     "facebookCardTitle": "Follow Ongoing Sites on Facebook",
     "facebookCardDesc": "Daily progress photos and installation reels from active sites.",
     "facebookButton": "Visit Facebook Page",
-    "formTitle": "Inspection & Quote Request Form",
-    "formSubtitle": "Fill in your project details below to generate a structured inspection brief directly in WhatsApp.",
-    "fields": {
-      "name": "Full Name",
-      "namePlaceholder": "e.g., Eng. Ahmed Mahmoud",
-      "phone": "Phone / WhatsApp Number",
-      "phonePlaceholder": "01xxxxxxxxx",
-      "city": "City / District",
-      "cityPlaceholder": "e.g., New Cairo / Sheikh Zayed",
-      "service": "Required Scope",
-      "area": "Estimated Area (m²)",
-      "areaPlaceholder": "e.g., 180 m²",
-      "notes": "Project Notes (Slab size, site stage...)",
-      "notesPlaceholder": "e.g., 120×240 porcelain slabs for reception and two bathrooms..."
-    },
-    "serviceOptions": {
-      "slabs": "Large-Format Porcelain Slabs",
-      "floors": "Porcelain / Ceramic Floors & Walls",
-      "bathrooms": "Luxury Bathrooms & Kitchens",
-      "stairs": "Staircases & 45° Mitered Edges",
-      "full": "Full Apartment / Villa Turnkey Tiling"
-    },
-    "submitButton": "Send Inspection Request via WhatsApp",
-    "validationError": "Please enter at least your name and phone number.",
-    "submittedNotice": "Inspection brief prepared! If WhatsApp did not open automatically, please click the Direct WhatsApp button.",
-    "whatsappFormPrefix": "New Site Inspection Request:"
+    "inspectionGuideTitle": "How Direct Inspection Works",
+    "serviceAreaDetail": "Serving Greater Cairo, New Cairo, Sheikh Zayed, New Administrative Capital, Alexandria, and the North Coast.",
+    "workingHours": "Consultation & site visits: Daily from 9:00 AM to 9:00 PM.",
+    "inspectionSteps": [
+      {
+        "title": "1. Share Your Site",
+        "description": "Message us your location, slab format, and estimated area on WhatsApp or call."
+      },
+      {
+        "title": "2. Laser Site Audit",
+        "description": "We inspect substrate flatness on-site and specify exact adhesive quantities."
+      },
+      {
+        "title": "3. Quote & Execution",
+        "description": "Receive a transparent installation quote and milestone schedule."
+      }
+    ]
   }
 }
