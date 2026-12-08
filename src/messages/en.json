@@ -71,6 +71,15 @@
       "badgePrecision": "0.0 mm Zero Lippage",
       "badgeFormat": "Slabs up to 160×320 cm",
       "badgeEpoxy": "Stain-Proof Epoxy Grout",
+      "badgeLaser": "3D Laser Leveling",
+      "thumbs": {
+        "slabs": "Porcelain Slabs",
+        "bathrooms": "Luxury Baths",
+        "kitchens": "Kitchen Islands",
+        "stairs": "45° Miter Stairs",
+        "commercial": "Commercial",
+        "laser": "Laser Leveling"
+      },
       "tabsLabel": "Select specialty",
       "tabs": {
         "slabs": {

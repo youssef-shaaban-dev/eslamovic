@@ -26,7 +26,7 @@ export const SITE_CONFIG = {
   phoneInternational: '+201555847990',
   phoneDisplay: '01555847990',
   whatsappNumber: '201555847990',
-  facebookUrl: 'https://www.facebook.com/eslamovic.cr',
+  facebookUrl: 'https://www.facebook.com/profile.php?id=61560796814831',
   countryCode: 'EG',
   areaServed: {
     ar: 'القاهرة الكبرى، الإسكندرية، والمدن الجديدة',
@@ -46,9 +46,9 @@ export type RouteKey = keyof typeof ROUTES;
 
 export const NAV_ITEMS: ReadonlyArray<{ key: RouteKey; href: string }> = [
   { key: 'home', href: ROUTES.home },
+  { key: 'about', href: ROUTES.about },
   { key: 'services', href: ROUTES.services },
   { key: 'projects', href: ROUTES.projects },
-  { key: 'about', href: ROUTES.about },
   { key: 'contact', href: ROUTES.contact },
 ];
 

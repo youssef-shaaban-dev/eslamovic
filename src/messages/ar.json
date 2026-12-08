@@ -71,6 +71,15 @@
       "badgePrecision": "زيرو تسنين 0.0 مم",
       "badgeFormat": "ألواح حتى ١٦٠×٣٢٠ سم",
       "badgeEpoxy": "فواصل إيبوكسي مقاومة",
+      "badgeLaser": "ضبط مناسيب بالليزر",
+      "thumbs": {
+        "slabs": "ألواح السلاب",
+        "bathrooms": "الحمامات الفاخرة",
+        "kitchens": "جزر المطابخ",
+        "stairs": "سلالم ٤٥ درجة",
+        "commercial": "مشاريع تجارية",
+        "laser": "تسوية بالليزر"
+      },
       "tabsLabel": "اختر التخصص",
       "tabs": {
         "slabs": {

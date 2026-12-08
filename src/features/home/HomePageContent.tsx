@@ -12,9 +12,10 @@ import { Link } from '@/i18n/navigation';
 import { MEDIA_REGISTRY } from '@/config/media';
 import { buildTelUrl, buildWhatsAppUrl, ROUTES } from '@/config/site';
 import { FEATURED_PROJECTS } from '@/features/projects/data/projects';
-import { HeroReveal, ScrollReveal } from '@/components/motion/GsapMotion';
+import { ScrollReveal } from '@/components/motion/GsapMotion';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { WhatsAppIcon } from '@/components/ui/BrandIcons';
+import { HeroShowcase } from './HeroShowcase';
 import { ReelShowcase } from './ReelShowcase';
 
 export async function HomePageContent() {
@@ -81,74 +82,10 @@ export async function HomePageContent() {
 
   return (
     <>
-      {/* 1. ARCHITECTURAL ROUNDED HERO + FLOATING SPECIALTY BAR */}
-      <section className="bg-surface-ivory pb-12 pt-5 sm:pb-16 sm:pt-8">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="relative min-h-[430px] overflow-hidden rounded-3xl border border-navy/20 bg-surface-light shadow-xl sm:min-h-[500px] lg:min-h-[540px]">
-            <Image
-              src={MEDIA_REGISTRY.home.heroImage}
-              alt={homeT('hero.heroImageAlt')}
-              fill
-              priority
-              sizes="(max-width: 1280px) 100vw, 1280px"
-              className="object-cover"
-            />
-            {/* Balanced readability scrim over the center of the hero photo */}
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-ink/45 via-ink/55 to-ink/70" />
+      {/* 1. HOME — HERO WITH INTERACTIVE THUMBNAIL STRIP */}
+      <HeroShowcase />
 
-            <div className="relative z-10 flex min-h-[430px] flex-col items-center justify-center px-5 py-14 text-center sm:min-h-[500px] sm:px-10 lg:min-h-[540px]">
-              <HeroReveal className="mx-auto max-w-3xl space-y-5">
-                <div
-                  data-hero-animate
-                  className="inline-flex items-center gap-2.5 rounded-full border border-white/30 bg-white/15 px-4 py-1.5 text-xs font-bold tracking-wider text-surface-ivory backdrop-blur-md"
-                >
-                  <span className="h-2 w-2 rounded-full bg-gold-light" aria-hidden="true" />
-                  <span>{homeT('hero.eyebrow')}</span>
-                </div>
-
-                <h1
-                  data-hero-animate
-                  className="font-display text-3xl font-extrabold leading-[1.2] tracking-tight text-white drop-shadow-sm sm:text-5xl lg:text-[3.35rem]"
-                >
-                  {homeT('hero.title')}
-                </h1>
-
-                <p
-                  data-hero-animate
-                  className="mx-auto max-w-2xl text-sm leading-relaxed text-surface-ivory/95 sm:text-lg"
-                >
-                  {homeT('hero.subtitle')}
-                </p>
-
-                <div
-                  data-hero-animate
-                  className="flex flex-wrap items-center justify-center gap-3.5 pt-2"
-                >
-                  <a
-                    href={whatsappHref}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2.5 rounded-xl bg-gold px-6 py-3.5 text-sm font-bold text-navy shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:bg-gold-light"
-                  >
-                    <WhatsAppIcon className="h-5 w-5" />
-                    <span>{homeT('hero.primaryCta')}</span>
-                  </a>
-
-                  <Link
-                    href={ROUTES.projects}
-                    className="inline-flex items-center gap-2 rounded-xl border border-white/40 bg-white/15 px-6 py-3.5 text-sm font-bold text-white backdrop-blur-md transition-colors hover:bg-white/25"
-                  >
-                    <span>{homeT('hero.secondaryCta')}</span>
-                    <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
-                  </Link>
-                </div>
-              </HeroReveal>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 2. WHY ESLAMÓVIĆ — EDITORIAL SPLIT + 3 STACKED ARCHITECTURAL IMAGE STRIPS */}
+      {/* 2. ABOUT / WHY ESLAMÓVIĆ (Matches 2nd item in Navbar & Footer) */}
       <section className="bg-white py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <ScrollReveal className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
@@ -175,7 +112,7 @@ export async function HomePageContent() {
 
               <div className="flex flex-wrap items-center gap-3 pt-2">
                 <Link
-                  href={ROUTES.services}
+                  href={ROUTES.about}
                   className="inline-flex items-center gap-2 rounded-xl border border-navy bg-navy px-6 py-3 text-sm font-bold text-surface-ivory transition-colors hover:bg-navy-deep"
                 >
                   <span>{homeT('valueProp.exploreServices')}</span>
@@ -186,7 +123,7 @@ export async function HomePageContent() {
                   href={whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-navy/30 bg-white px-6 py-3 text-sm font-bold text-navy transition-colors hover:border-navy hover:bg-navy/5"
+                  className="inline-flex items-center gap-2 rounded-xl border border-navy/30 bg-white px-6 py-3 text-sm font-bold text-navy transition-colors hover:border-gold hover:bg-gold/10"
                 >
                   <WhatsAppIcon className="h-4 w-4 text-gold" />
                   <span>{homeT('valueProp.whatsappNow')}</span>
@@ -199,7 +136,7 @@ export async function HomePageContent() {
               {stackedGalleryStrips.map((strip, idx) => (
                 <div
                   key={idx}
-                  className="relative h-32 w-full overflow-hidden rounded-2xl border border-navy/20 bg-surface-light shadow-xs sm:h-36"
+                  className="relative h-32 w-full overflow-hidden rounded-2xl border border-navy/15 bg-surface-light shadow-xs sm:h-36"
                 >
                   <Image
                     src={strip.src}
@@ -216,16 +153,23 @@ export async function HomePageContent() {
         </div>
       </section>
 
-      {/* 3. PRECISION CRAFTSMANSHIP STANDARDS */}
+      {/* 3. SERVICES & ENGINEERING STANDARDS (Matches 3rd item in Navbar & Footer) */}
       <section className="border-y border-navy/15 bg-surface-light py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <ScrollReveal>
+          <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
             <SectionHeading
               eyebrow={homeT('standards.eyebrow')}
               title={homeT('standards.title')}
               subtitle={homeT('standards.subtitle')}
             />
-          </ScrollReveal>
+            <Link
+              href={ROUTES.services}
+              className="inline-flex shrink-0 items-center gap-2 rounded-xl border border-navy/30 bg-white px-5 py-3 text-sm font-bold text-navy transition-colors hover:border-navy hover:bg-navy hover:text-surface-ivory"
+            >
+              <span>{homeT('valueProp.exploreServices')}</span>
+              <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
+            </Link>
+          </div>
 
           <ScrollReveal
             staggerSelector="[data-standard-card]"
@@ -237,11 +181,11 @@ export async function HomePageContent() {
                 <article
                   key={item.code}
                   data-standard-card
-                  className="flex flex-col justify-between rounded-2xl border border-navy/20 bg-white p-6 shadow-2xs transition-all duration-300 hover:-translate-y-0.5 hover:border-navy"
+                  className="flex flex-col justify-between rounded-2xl border border-navy/15 bg-white p-6 shadow-2xs transition-all duration-300 hover:-translate-y-0.5 hover:border-gold"
                 >
                   <div>
                     <div className="flex items-center justify-between">
-                      <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-navy/20 bg-surface-ivory text-navy">
+                      <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-gold/30 bg-surface-ivory text-navy">
                         <Icon className="h-5 w-5" aria-hidden="true" />
                       </span>
                       <span className="font-mono text-sm font-bold text-gold">
@@ -262,7 +206,7 @@ export async function HomePageContent() {
         </div>
       </section>
 
-      {/* 4. FEATURED PORCELAIN PROJECTS GRID */}
+      {/* 4. PROJECTS & LIVE REEL SHOWCASE (Matches 4th item in Navbar & Footer) */}
       <section className="bg-surface-ivory py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
@@ -289,7 +233,7 @@ export async function HomePageContent() {
                 key={project.id}
                 href={ROUTES.projects}
                 data-project-card
-                className="group flex flex-col overflow-hidden rounded-2xl border border-navy/20 bg-white shadow-2xs transition-all duration-300 hover:-translate-y-1 hover:border-navy hover:shadow-md"
+                className="group flex flex-col overflow-hidden rounded-2xl border border-navy/15 bg-white shadow-2xs transition-all duration-300 hover:-translate-y-1 hover:border-gold hover:shadow-md"
               >
                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-light">
                   <Image
@@ -302,7 +246,7 @@ export async function HomePageContent() {
                   />
                   <span
                     dir="ltr"
-                    className="absolute top-3 start-3 rounded-md border border-navy/25 bg-white/95 px-2.5 py-1 font-mono text-[11px] font-bold text-navy shadow-xs backdrop-blur-sm"
+                    className="absolute top-3 start-3 rounded-md border border-navy/20 bg-white/95 px-2.5 py-1 font-mono text-[11px] font-bold text-navy shadow-xs backdrop-blur-sm"
                   >
                     {project.slabSpec}
                   </span>
@@ -320,30 +264,28 @@ export async function HomePageContent() {
               </Link>
             ))}
           </ScrollReveal>
-        </div>
-      </section>
 
-      {/* 5. SHORT REEL / VIDEO SHOWCASE */}
-      <section className="border-t border-navy/15 bg-surface-light py-16 text-ink sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <ScrollReveal>
-            <SectionHeading
-              eyebrow={homeT('reel.eyebrow')}
-              title={homeT('reel.title')}
-              subtitle={homeT('reel.subtitle')}
-            />
-          </ScrollReveal>
+          {/* Motion Reel Subsection */}
+          <div className="mt-20">
+            <ScrollReveal>
+              <SectionHeading
+                eyebrow={homeT('reel.eyebrow')}
+                title={homeT('reel.title')}
+                subtitle={homeT('reel.subtitle')}
+              />
+            </ScrollReveal>
 
-          <div className="mt-10">
-            <ReelShowcase clips={reelClips} />
+            <div className="mt-10">
+              <ReelShowcase clips={reelClips} />
+            </div>
           </div>
         </div>
       </section>
 
-      {/* 6. QUICK INSPECTION CTA BANNER */}
-      <section className="bg-surface-ivory py-16 sm:py-20">
+      {/* 5. CONTACT / QUICK INSPECTION CTA (Matches 5th item in Navbar & Footer) */}
+      <section className="border-t border-navy/15 bg-surface-light py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="relative overflow-hidden rounded-3xl border-2 border-navy/25 bg-white px-6 py-12 text-navy shadow-md sm:px-12 sm:py-16">
+          <div className="relative overflow-hidden rounded-3xl border border-gold/40 bg-white px-6 py-12 text-navy shadow-md sm:px-12 sm:py-16">
             <div className="bg-architectural-grid pointer-events-none absolute inset-0" />
             <div className="relative flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
               <div className="max-w-2xl">
@@ -370,9 +312,9 @@ export async function HomePageContent() {
                 </a>
                 <a
                   href={telHref}
-                  className="inline-flex items-center gap-2.5 rounded-xl border border-navy/30 bg-surface-ivory px-6 py-3.5 text-sm font-bold text-navy transition-colors hover:border-navy hover:bg-navy/5"
+                  className="inline-flex items-center gap-2.5 rounded-xl border border-navy/30 bg-surface-ivory px-6 py-3.5 text-sm font-bold text-navy transition-colors hover:border-gold hover:bg-gold/10"
                 >
-                  <Phone className="h-4 w-4 text-navy" aria-hidden="true" />
+                  <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
                   <span>{homeT('ctaBanner.callButton')}</span>
                 </a>
               </div>
