@@ -15,7 +15,6 @@ import { FEATURED_PROJECTS } from '@/features/projects/data/projects';
 import { HeroReveal, ScrollReveal } from '@/components/motion/GsapMotion';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { WhatsAppIcon } from '@/components/ui/BrandIcons';
-import { HeroSpecialtyBar } from './HeroSpecialtyBar';
 import { ReelShowcase } from './ReelShowcase';
 
 export async function HomePageContent() {
@@ -97,7 +96,7 @@ export async function HomePageContent() {
             {/* Balanced readability scrim over the center of the hero photo */}
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-ink/45 via-ink/55 to-ink/70" />
 
-            <div className="relative z-10 flex min-h-[430px] flex-col items-center justify-center px-5 pb-20 pt-12 text-center sm:min-h-[500px] sm:px-10 sm:pb-24 lg:min-h-[540px]">
+            <div className="relative z-10 flex min-h-[430px] flex-col items-center justify-center px-5 py-14 text-center sm:min-h-[500px] sm:px-10 lg:min-h-[540px]">
               <HeroReveal className="mx-auto max-w-3xl space-y-5">
                 <div
                   data-hero-animate
@@ -120,11 +119,32 @@ export async function HomePageContent() {
                 >
                   {homeT('hero.subtitle')}
                 </p>
+
+                <div
+                  data-hero-animate
+                  className="flex flex-wrap items-center justify-center gap-3.5 pt-2"
+                >
+                  <a
+                    href={whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2.5 rounded-xl bg-gold px-6 py-3.5 text-sm font-bold text-navy shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:bg-gold-light"
+                  >
+                    <WhatsAppIcon className="h-5 w-5" />
+                    <span>{homeT('hero.primaryCta')}</span>
+                  </a>
+
+                  <Link
+                    href={ROUTES.projects}
+                    className="inline-flex items-center gap-2 rounded-xl border border-white/40 bg-white/15 px-6 py-3.5 text-sm font-bold text-white backdrop-blur-md transition-colors hover:bg-white/25"
+                  >
+                    <span>{homeT('hero.secondaryCta')}</span>
+                    <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
+                  </Link>
+                </div>
               </HeroReveal>
             </div>
           </div>
-
-          <HeroSpecialtyBar />
         </div>
       </section>
 

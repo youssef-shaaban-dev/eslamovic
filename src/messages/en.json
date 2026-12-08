@@ -7,6 +7,14 @@
     "whatsappDefaultMessage": "Hello, I would like to schedule an engineering site inspection and porcelain installation quote with Eslamóvić.",
     "logoAlt": "Eslamóvić — Porcelain Installation ER Monogram Logo"
   },
+  "notFound": {
+    "code": "404",
+    "eyebrow": "Page Not Found",
+    "title": "Sorry, we couldn’t find that page",
+    "description": "The link you followed may be broken or the page has been moved. Return to the homepage or explore our completed porcelain projects.",
+    "homeCta": "Back to Home",
+    "projectsCta": "Explore Projects"
+  },
   "nav": {
     "home": "Home",
     "services": "Services",
