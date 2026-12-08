@@ -1,8 +1,10 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
+import gsap from 'gsap';
+import { useGSAP } from '@gsap/react';
 import { Menu, X, Globe, ArrowUpRight, Phone } from 'lucide-react';
 import { Link, usePathname } from '@/i18n/navigation';
 import { MEDIA_REGISTRY } from '@/config/media';
@@ -15,8 +17,15 @@ import {
 } from '@/config/site';
 import { WhatsAppIcon } from '@/components/ui/BrandIcons';
 
+gsap.registerPlugin(useGSAP);
+
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [shouldRenderDrawer, setShouldRenderDrawer] = useState(false);
+  const drawerWrapRef = useRef<HTMLDivElement>(null);
+  const backdropRef = useRef<HTMLDivElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
+
   const locale = useLocale() as AppLocale;
   const pathname = usePathname();
   const navT = useTranslations('nav');
@@ -26,24 +35,129 @@ export function Navbar() {
   const whatsappHref = buildWhatsAppUrl(brandT('whatsappDefaultMessage'));
   const telHref = buildTelUrl();
 
-  // Close mobile drawer on Escape key
+  const openMenu = () => {
+    setShouldRenderDrawer(true);
+    setMobileOpen(true);
+  };
+
+  const closeMenu = () => {
+    setMobileOpen(false);
+  };
+
+  const toggleMenu = () => {
+    if (mobileOpen) {
+      closeMenu();
+    } else {
+      openMenu();
+    }
+  };
+
+  // Close on Escape and lock background scroll while open
   useEffect(() => {
     if (!mobileOpen) return;
+
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setMobileOpen(false);
+      if (e.key === 'Escape') closeMenu();
     };
     window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
+
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
   }, [mobileOpen]);
+
+  // Luxury unhurried GSAP open/close + staggered link reveal
+  useGSAP(
+    () => {
+      if (!shouldRenderDrawer) return;
+      const backdrop = backdropRef.current;
+      const panel = panelRef.current;
+      if (!backdrop || !panel) return;
+
+      const items = panel.querySelectorAll('[data-mobile-nav-item]');
+      const reducedMotion = window.matchMedia(
+        '(prefers-reduced-motion: reduce)'
+      ).matches;
+
+      const ctx = gsap.context(() => {
+        if (mobileOpen) {
+          if (reducedMotion) {
+            gsap.set([backdrop, panel, items], { clearProps: 'all' });
+            return;
+          }
+
+          gsap.fromTo(
+            backdrop,
+            { opacity: 0 },
+            { opacity: 1, duration: 0.45, ease: 'power2.out' }
+          );
+
+          gsap.fromTo(
+            panel,
+            { opacity: 0, y: -18 },
+            { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out' }
+          );
+
+          gsap.fromTo(
+            items,
+            { opacity: 0, y: 16 },
+            {
+              opacity: 1,
+              y: 0,
+              duration: 0.52,
+              stagger: 0.085,
+              delay: 0.12,
+              ease: 'power3.out',
+              clearProps: 'transform,opacity',
+            }
+          );
+        } else {
+          if (reducedMotion) {
+            setShouldRenderDrawer(false);
+            return;
+          }
+
+          const tl = gsap.timeline({
+            onComplete: () => setShouldRenderDrawer(false),
+          });
+
+          tl.to(items, {
+            opacity: 0,
+            y: -10,
+            duration: 0.28,
+            stagger: { each: 0.04, from: 'end' },
+            ease: 'power2.in',
+          })
+            .to(
+              panel,
+              { opacity: 0, y: -14, duration: 0.38, ease: 'power3.inOut' },
+              '-=0.14'
+            )
+            .to(
+              backdrop,
+              { opacity: 0, duration: 0.35, ease: 'power2.inOut' },
+              '<'
+            );
+        }
+      }, drawerWrapRef);
+
+      return () => ctx.revert();
+    },
+    { dependencies: [mobileOpen, shouldRenderDrawer], scope: drawerWrapRef }
+  );
 
   return (
     <header className="sticky top-0 z-50 border-b border-gold/25 bg-surface-ivory/95 text-navy backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-2.5 sm:px-6 lg:px-8">
+      <div className="relative z-50 mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-2.5 sm:px-6 lg:px-8">
         {/* Brand Full Lockup Logo */}
         <Link
           href="/"
           className="group flex items-center gap-3 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-navy"
-          onClick={() => setMobileOpen(false)}
+          onClick={closeMenu}
         >
           <Image
             src={MEDIA_REGISTRY.brand.logo}
@@ -92,7 +206,7 @@ export function Navbar() {
             href={pathname || '/'}
             locale={targetLocale}
             aria-label={navT('switchLanguageLabel')}
-            onClick={() => setMobileOpen(false)}
+            onClick={closeMenu}
             className="inline-flex items-center gap-1.5 rounded-full border border-navy/25 bg-white px-3.5 py-2 text-xs font-bold text-navy transition-colors hover:border-gold hover:bg-gold/10"
           >
             <Globe className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
@@ -111,10 +225,10 @@ export function Navbar() {
 
           <button
             type="button"
-            onClick={() => setMobileOpen((prev) => !prev)}
+            onClick={toggleMenu}
             aria-expanded={mobileOpen}
             aria-label={mobileOpen ? navT('closeMenu') : navT('openMenu')}
-            className={`inline-flex h-10 w-10 items-center justify-center rounded-full border transition-all duration-300 lg:hidden ${
+            className={`inline-flex h-10 w-10 items-center justify-center rounded-full border transition-all duration-500 lg:hidden ${
               mobileOpen
                 ? 'border-gold bg-gold/15 text-navy rotate-90'
                 : 'border-navy/25 bg-white text-navy hover:border-gold'
@@ -129,16 +243,22 @@ export function Navbar() {
         </div>
       </div>
 
-      {/* Smooth Animated Editorial Mobile Drawer */}
-      <div
-        className={`grid transition-[grid-template-rows,opacity] duration-300 ease-out lg:hidden ${
-          mobileOpen
-            ? 'grid-rows-[1fr] opacity-100'
-            : 'grid-rows-[0fr] opacity-0 pointer-events-none'
-        }`}
-      >
-        <div className="overflow-hidden">
-          <div className="border-t border-gold/25 bg-surface-ivory/98 px-5 pb-6 pt-3 shadow-xl backdrop-blur-xl">
+      {/* Overlay Mobile Drawer (Covers Hero without pushing layout down) */}
+      {shouldRenderDrawer && (
+        <div ref={drawerWrapRef} className="lg:hidden">
+          {/* Soft Blurred Backdrop */}
+          <div
+            ref={backdropRef}
+            onClick={closeMenu}
+            aria-hidden="true"
+            className="fixed inset-x-0 top-full bottom-0 z-40 h-screen bg-ink/35 backdrop-blur-xs"
+          />
+
+          {/* Floating Editorial Menu Panel */}
+          <div
+            ref={panelRef}
+            className="absolute inset-x-0 top-full z-50 border-t border-gold/25 bg-surface-ivory/98 px-5 pb-7 pt-3 shadow-2xl backdrop-blur-xl"
+          >
             <nav aria-label="Mobile" className="divide-y divide-navy/10">
               {NAV_ITEMS.map((item, idx) => {
                 const isActive =
@@ -151,8 +271,9 @@ export function Navbar() {
                   <Link
                     key={item.key}
                     href={item.href}
-                    onClick={() => setMobileOpen(false)}
-                    className={`group flex items-center justify-between py-4 transition-all duration-200 ${
+                    data-mobile-nav-item
+                    onClick={closeMenu}
+                    className={`group flex items-center justify-between py-4 transition-colors duration-200 ${
                       isActive
                         ? 'text-navy'
                         : 'text-navy/85 hover:text-navy'
@@ -162,16 +283,12 @@ export function Navbar() {
                       <span className="font-mono text-xs font-bold text-gold">
                         {indexLabel}
                       </span>
-                      <span
-                        className={`font-display text-lg font-bold transition-transform duration-200 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 ${
-                          isActive ? 'text-navy' : ''
-                        }`}
-                      >
+                      <span className="font-display text-lg font-bold transition-transform duration-300 group-hover:translate-x-1 rtl:group-hover:-translate-x-1">
                         {navT(item.key)}
                       </span>
                     </span>
                     <ArrowUpRight
-                      className={`h-4 w-4 transition-transform duration-200 rtl:-scale-x-100 ${
+                      className={`h-4 w-4 transition-transform duration-300 rtl:-scale-x-100 ${
                         isActive
                           ? 'text-gold'
                           : 'text-navy/45 group-hover:text-gold'
@@ -184,7 +301,10 @@ export function Navbar() {
             </nav>
 
             {/* Concierge / Direct Contact Strip */}
-            <div className="mt-5 flex items-center justify-between gap-3 rounded-2xl border border-gold/35 bg-white px-4 py-3.5 shadow-2xs">
+            <div
+              data-mobile-nav-item
+              className="mt-5 flex items-center justify-between gap-3 rounded-2xl border border-gold/35 bg-white px-4 py-3.5 shadow-2xs"
+            >
               <a
                 href={telHref}
                 dir="ltr"
@@ -198,7 +318,7 @@ export function Navbar() {
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => setMobileOpen(false)}
+                onClick={closeMenu}
                 className="inline-flex items-center gap-1.5 text-xs font-bold text-gold hover:text-navy"
               >
                 <WhatsAppIcon className="h-3.5 w-3.5" />
@@ -207,7 +327,7 @@ export function Navbar() {
             </div>
           </div>
         </div>
-      </div>
+      )}
     </header>
   );
 }

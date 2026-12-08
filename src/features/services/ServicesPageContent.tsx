@@ -3,7 +3,8 @@ import { getTranslations } from 'next-intl/server';
 import { CheckCircle2 } from 'lucide-react';
 import { MEDIA_REGISTRY } from '@/config/media';
 import { buildWhatsAppUrl } from '@/config/site';
-import { HeroReveal, ScrollReveal } from '@/components/motion/GsapMotion';
+import { ScrollReveal } from '@/components/motion/GsapMotion';
+import { PageHero } from '@/components/layout/PageHero';
 import { WhatsAppIcon } from '@/components/ui/BrandIcons';
 
 const SERVICE_IMAGE_MAP = [
@@ -16,6 +17,7 @@ const SERVICE_IMAGE_MAP = [
 
 export async function ServicesPageContent() {
   const t = await getTranslations('services');
+  const navT = await getTranslations('nav');
 
   const services = [0, 1, 2, 3, 4].map((idx) => {
     const title = t(`items.${idx}.title`);
@@ -35,32 +37,14 @@ export async function ServicesPageContent() {
 
   return (
     <>
-      <section className="relative overflow-hidden border-b border-navy/15 bg-surface-light py-14 text-navy sm:py-20">
-        <div className="bg-architectural-grid pointer-events-none absolute inset-0" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <HeroReveal className="max-w-3xl">
-            <div
-              data-hero-animate
-              className="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.16em] text-navy"
-            >
-              <span className="h-px w-8 bg-gold" aria-hidden="true" />
-              <span>{t('eyebrow')}</span>
-            </div>
-            <h1
-              data-hero-animate
-              className="mt-3 font-display text-3xl font-extrabold leading-tight text-navy sm:text-5xl"
-            >
-              {t('title')}
-            </h1>
-            <p
-              data-hero-animate
-              className="mt-4 text-base leading-relaxed text-ink/75 sm:text-lg"
-            >
-              {t('subtitle')}
-            </p>
-          </HeroReveal>
-        </div>
-      </section>
+      <PageHero
+        breadcrumbLabel={navT('services')}
+        eyebrow={t('eyebrow')}
+        title={t('title')}
+        subtitle={t('subtitle')}
+        imageSrc={MEDIA_REGISTRY.services.slabs}
+        imageAlt={t('items.0.imageAlt')}
+      />
 
       <section className="bg-surface-ivory py-14 sm:py-20">
         <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
