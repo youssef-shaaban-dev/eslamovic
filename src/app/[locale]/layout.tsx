@@ -89,10 +89,14 @@ export default async function LocaleLayout({
     <html
       lang={typedLocale}
       dir={dir}
+      data-scroll-behavior="smooth"
       className={`${fontVariables} antialiased`}
       style={activeFontVars as React.CSSProperties}
     >
-      <body className="min-h-screen flex flex-col bg-surface-ivory text-ink selection:bg-gold selection:text-navy">
+      <body
+        suppressHydrationWarning
+        className="min-h-screen flex flex-col bg-surface-ivory text-ink selection:bg-gold selection:text-navy"
+      >
         <LocalBusinessJsonLd locale={typedLocale} />
         <NextIntlClientProvider locale={typedLocale} messages={messages}>
           <Navbar />

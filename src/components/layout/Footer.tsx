@@ -30,25 +30,15 @@ export async function Footer() {
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand Summary */}
           <div className="space-y-4">
-            <div className="flex items-center gap-3">
-              <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-lg border border-navy/25 bg-white shadow-xs">
-                <Image
-                  src={MEDIA_REGISTRY.brand.logo}
-                  alt={brandT('logoAlt')}
-                  fill
-                  sizes="48px"
-                  className="object-cover"
-                />
-              </div>
-              <div>
-                <p className="font-display text-base font-bold text-navy">
-                  {brandT('name')}
-                </p>
-                <p className="text-xs font-semibold text-gold">
-                  {brandT('shortName')}
-                </p>
-              </div>
-            </div>
+            <Link href="/" className="inline-block">
+              <Image
+                src={MEDIA_REGISTRY.brand.logo}
+                alt={brandT('logoAlt')}
+                width={530}
+                height={560}
+                className="h-24 w-auto object-contain"
+              />
+            </Link>
             <p className="text-sm leading-relaxed text-ink/75">
               {footerT('description')}
             </p>

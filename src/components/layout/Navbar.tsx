@@ -26,33 +26,20 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-navy/15 bg-surface-ivory/95 text-navy backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
-        {/* Brand Identity + Clean ER Monogram Slot */}
+        {/* Brand Full Lockup Logo */}
         <Link
           href="/"
           className="group flex items-center gap-3 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-navy"
           onClick={() => setMobileOpen(false)}
         >
-          <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-lg border border-navy/25 bg-white shadow-xs transition-transform duration-300 group-hover:scale-[1.03]">
-            <Image
-              src={MEDIA_REGISTRY.brand.logo}
-              alt={brandT('logoAlt')}
-              fill
-              sizes="44px"
-              className="object-cover"
-              priority
-            />
-          </div>
-          <div className="flex flex-col">
-            <span className="font-display text-base font-bold tracking-tight text-navy sm:text-lg">
-              {brandT('name')}
-            </span>
-            <span
-              dir="ltr"
-              className="hidden text-start text-[11px] font-semibold text-navy/70 sm:block"
-            >
-              {brandT('phoneDisplay')}
-            </span>
-          </div>
+          <Image
+            src={MEDIA_REGISTRY.brand.logo}
+            alt={brandT('logoAlt')}
+            width={530}
+            height={560}
+            priority
+            className="h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03] sm:h-14"
+          />
         </Link>
 
         {/* Desktop Navigation */}

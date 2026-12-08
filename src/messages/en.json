@@ -62,12 +62,38 @@
       "heroImageAlt": "Luxury contemporary villa living room clad in book-matched large-format Calacatta porcelain slabs",
       "badgePrecision": "0.0 mm Zero Lippage",
       "badgeFormat": "Slabs up to 160×320 cm",
-      "badgeEpoxy": "Stain-Proof Epoxy Grout"
+      "badgeEpoxy": "Stain-Proof Epoxy Grout",
+      "tabsLabel": "Select specialty",
+      "tabs": {
+        "slabs": {
+          "label": "Porcelain Slabs",
+          "hint": "120×240 & 160×320 cm slabs installed with laser leveling and zero lippage."
+        },
+        "bathrooms": {
+          "label": "Bathrooms & Kitchens",
+          "hint": "Linear drains, waterproofing membranes, mitered niches, and epoxy grout."
+        },
+        "stairs": {
+          "label": "Stairs & 45° Miters",
+          "hint": "Water-cooled diamond 45° jolly cuts reinforced with structural epoxy."
+        },
+        "prep": {
+          "label": "Surface Prep & Laser",
+          "hint": "Digital laser flatness audits, crack isolation, and certified primers."
+        }
+      }
     },
     "valueProp": {
       "eyebrow": "Why Eslamóvić",
       "title": "Luxury Finish Starts Beneath the Slab",
       "description": "Large-format porcelain leaves zero margin for guesswork. We combine master field craftsmanship with certified flexible adhesives and precision tooling to guarantee lasting structural stability.",
+      "highlights": [
+        "3D laser leveling with 0.0 mm zero-lippage tolerance",
+        "Water-cooled diamond 45° mitered edges without chipping",
+        "100% full-bed coverage using deformable C2TE S1 adhesives"
+      ],
+      "exploreServices": "Explore Services",
+      "whatsappNow": "Book via WhatsApp",
       "stats": [
         { "value": "0.0 mm", "label": "Inter-Slab Lippage Tolerance" },
         { "value": "45°", "label": "Water-Cooled Mitered Edges" },
