@@ -73,14 +73,14 @@ export function HeroShowcase() {
                 {homeT('hero.subtitle')}
               </p>
 
-              {/* Dual-Action Pill Capsule */}
+              {/* Responsive Dual-Action CTA (Stacked sleek pills on mobile, unified capsule on sm+) */}
               <div
                 data-hero-animate
-                className="inline-flex flex-wrap items-center justify-center gap-2 rounded-full border border-white/25 bg-ink/55 p-1.5 shadow-xl backdrop-blur-md"
+                className="mx-auto flex w-full max-w-xs flex-col items-stretch justify-center gap-2.5 sm:inline-flex sm:w-auto sm:max-w-none sm:flex-row sm:items-center sm:gap-2 sm:rounded-full sm:border sm:border-white/25 sm:bg-ink/55 sm:p-1.5 sm:shadow-xl sm:backdrop-blur-md"
               >
                 <Link
                   href={ROUTES.projects}
-                  className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-xs font-bold text-navy transition-colors hover:bg-surface-ivory sm:px-6 sm:py-3 sm:text-sm"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-5 py-3 text-xs font-bold text-navy shadow-md transition-colors hover:bg-surface-ivory sm:w-auto sm:px-6 sm:shadow-none sm:text-sm"
                 >
                   <span>{homeT('hero.secondaryCta')}</span>
                   <ArrowRight className="h-4 w-4 text-gold rtl:rotate-180" aria-hidden="true" />
@@ -90,7 +90,7 @@ export function HeroShowcase() {
                   href={whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-xs font-bold text-white transition-colors hover:bg-white/10 sm:px-6 sm:py-3 sm:text-sm"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/30 bg-ink/60 px-5 py-3 text-xs font-bold text-white backdrop-blur-md transition-colors hover:bg-ink/75 sm:w-auto sm:border-transparent sm:bg-transparent sm:px-6 sm:backdrop-blur-none sm:hover:bg-white/10 sm:text-sm"
                 >
                   <WhatsAppIcon className="h-4 w-4 text-gold-light" />
                   <span>{homeT('hero.primaryCta')}</span>
@@ -103,7 +103,7 @@ export function HeroShowcase() {
         {/* Floating Architectural Thumbnail Strip */}
         <div className="relative z-20 mx-auto -mt-12 max-w-6xl px-2 sm:-mt-16 sm:px-6">
           <div className="rounded-2xl border border-gold/30 bg-white p-2.5 shadow-2xl sm:p-3">
-            <div className="grid grid-cols-3 gap-2 sm:gap-2.5 lg:grid-cols-6">
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-2.5 lg:grid-cols-6">
               {HERO_THUMBS.map((thumb, index) => {
                 const isActive = index === activeIndex;
                 return (
