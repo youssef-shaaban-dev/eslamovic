@@ -1,0 +1,373 @@
+{
+  "brand": {
+    "name": "Eslamóvić — Porcelain Installation",
+    "shortName": "Eslamóvić",
+    "tagline": "Specialists in Luxury Porcelain & Large-Format Slab Installation",
+    "phoneDisplay": "01555847990",
+    "whatsappDefaultMessage": "Hello, I would like to schedule an engineering site inspection and porcelain installation quote with Eslamóvić.",
+    "logoAlt": "Eslamóvić — Porcelain Installation ER Monogram Logo"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "bookInspection": "Book Inspection",
+    "switchLanguage": "عربي",
+    "switchLanguageLabel": "التحويل إلى العربية",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu"
+  },
+  "footer": {
+    "description": "Precision architectural installation of large-format porcelain slabs, ceramic surfaces, mitered staircases, and luxury bathrooms executed to laser-calibrated tolerances.",
+    "quickLinksTitle": "Quick Links",
+    "servicesTitle": "Core Specialties",
+    "contactTitle": "Direct Contact",
+    "areaServed": "Greater Cairo • Alexandria • New Developments",
+    "whatsappCta": "Chat on WhatsApp",
+    "callCta": "Call Direct",
+    "facebookCta": "Facebook Page",
+    "rights": "All rights reserved to Eslamóvić — Porcelain Installation."
+  },
+  "seo": {
+    "home": {
+      "title": "Eslamóvić — Porcelain Installation | Large-Format Slabs & Luxury Tiling",
+      "description": "Specialized porcelain & ceramic installation contractor delivering laser-leveled floors, zero-lippage slabs, 45-degree mitered edges, and epoxy grouting. Call 01555847990."
+    },
+    "services": {
+      "title": "Services | Porcelain Slabs, Luxury Bathrooms & Mitered Stairs — Eslamóvić",
+      "description": "Explore our specialized services: large-format porcelain slabs, ceramic flooring & walls, luxury bathrooms & kitchens, 45-degree mitered stairs, and surface preparation."
+    },
+    "projects": {
+      "title": "Projects Portfolio | Porcelain & Architectural Finishes — Eslamóvić",
+      "description": "Browse our portfolio of completed residential and commercial porcelain projects through high-resolution photography and short site walkthrough reels."
+    },
+    "about": {
+      "title": "About & Engineering Standards | Eslamóvić — Porcelain Installation",
+      "description": "Learn about Eslamóvić's architectural tiling methodology, 5-step execution workflow, and zero-hollowness quality guarantees."
+    },
+    "contact": {
+      "title": "Contact & Book Site Inspection | Eslamóvić — 01555847990",
+      "description": "Request an architectural site inspection or installation quote via WhatsApp, direct call at 01555847990, or our quick inspection request form."
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Architectural Precision in Every Millimeter",
+      "title": "Master Installation of Luxury Porcelain & Large-Format Slabs",
+      "subtitle": "We execute high-end residential and commercial porcelain surfaces with 3D laser leveling, zero-lippage systems, and razor-sharp 45-degree mitered edges so every room reads as one continuous monolith.",
+      "primaryCta": "Book Inspection on WhatsApp",
+      "secondaryCta": "Explore Projects",
+      "heroImageAlt": "Luxury contemporary villa living room clad in book-matched large-format Calacatta porcelain slabs",
+      "badgePrecision": "0.0 mm Zero Lippage",
+      "badgeFormat": "Slabs up to 160×320 cm",
+      "badgeEpoxy": "Stain-Proof Epoxy Grout"
+    },
+    "valueProp": {
+      "eyebrow": "Why Eslamóvić",
+      "title": "Luxury Finish Starts Beneath the Slab",
+      "description": "Large-format porcelain leaves zero margin for guesswork. We combine master field craftsmanship with certified flexible adhesives and precision tooling to guarantee lasting structural stability.",
+      "stats": [
+        { "value": "0.0 mm", "label": "Inter-Slab Lippage Tolerance" },
+        { "value": "45°", "label": "Water-Cooled Mitered Edges" },
+        { "value": "100%", "label": "Full-Bed Adhesive Coverage" },
+        { "value": "C2TE S1", "label": "Certified Slab Adhesives" }
+      ]
+    },
+    "standards": {
+      "eyebrow": "Engineering Standards",
+      "title": "Four Non-Negotiable Pillars on Every Site",
+      "subtitle": "Each installation phase is verified with calibrated instruments to achieve glass-flat planes and hairline joints.",
+      "imageAlt": "Close-up of large-format porcelain slab installation with leveling clips and green laser alignment",
+      "items": [
+        {
+          "code": "01",
+          "title": "Laser Leveling & Slope Control",
+          "description": "Full elevation mapping and drainage slope calibration with multi-axis lasers before setting the first slab to eliminate low spots or standing water."
+        },
+        {
+          "code": "02",
+          "title": "Zero-Lippage Alignment",
+          "description": "Precision clip-and-wedge leveling systems paired with mechanical vibration to purge air pockets and guarantee flush joint transitions."
+        },
+        {
+          "code": "03",
+          "title": "Clean 45° Mitered Edges",
+          "description": "Diamond-finished 45-degree jolly cuts on external corners, shower niches, and countertops for seamless monolithic returns without bulky metal trims."
+        },
+        {
+          "code": "04",
+          "title": "High-Durability Epoxy Grouting",
+          "description": "Waterproof, stain-resistant epoxy and high-performance polymer grouts color-matched to porcelain veining for hygienic, enduring joints."
+        }
+      ]
+    },
+    "featured": {
+      "eyebrow": "Selected Commissions",
+      "title": "Built Spaces Defined by Detail",
+      "subtitle": "Curated residential receptions, spa bathrooms, kitchens, and architectural staircases executed to exacting tolerances.",
+      "viewAll": "View All Projects"
+    },
+    "reel": {
+      "eyebrow": "On-Site Craft",
+      "title": "Live Motion Showcase of Finished Surfaces",
+      "subtitle": "Short muted clips highlighting surface flatness, joint continuity, and light reflection across delivered spaces.",
+      "clips": [
+        {
+          "id": "living",
+          "title": "Seamless Open-Plan Living Slabs",
+          "caption": "Continuous vein flow and mirror-flat reflection across wide spans"
+        },
+        {
+          "id": "terrace",
+          "title": "Indoor-Outdoor Architectural Continuity",
+          "caption": "Full waterproofing and calibrated drainage gradients for wet zones"
+        }
+      ]
+    },
+    "ctaBanner": {
+      "eyebrow": "Planning Your Next Project?",
+      "title": "Schedule an Engineering Site Inspection",
+      "subtitle": "We inspect substrate flatness, review architectural layouts, and specify the exact adhesive system and execution timeline.",
+      "whatsappButton": "Message on WhatsApp",
+      "callButton": "Call 01555847990"
+    }
+  },
+  "services": {
+    "eyebrow": "Technical Disciplines",
+    "title": "Architectural Installation Services",
+    "subtitle": "Dedicated specialist crews and precision wet-cutting equipment built for demanding formats across luxury residences and commercial spaces.",
+    "inquireCta": "Inquire About This Service on WhatsApp",
+    "whatsappTemplate": "Hello, I would like to inquire about ({serviceName}) with Eslamóvić — Porcelain Installation.",
+    "items": [
+      {
+        "id": "slabs",
+        "code": "01",
+        "title": "Large-Format Porcelain Slabs",
+        "description": "Handling and setting 120×240 cm and 160×320 cm slabs using vacuum lifting frames, double-buttering troweling, and deformable C2TE S1 adhesives.",
+        "imageAlt": "Book-matched large-format porcelain slabs installed seamlessly in a luxury living hall",
+        "specs": [
+          "Safe vacuum-frame handling preventing micro-fractures",
+          "Book-matched vein continuity across floors and feature walls",
+          "Hairline 1.5–2 mm joints calibrated with precision leveling systems"
+        ]
+      },
+      {
+        "id": "ceramic",
+        "code": "02",
+        "title": "Ceramic Flooring & Wall Cladding",
+        "description": "Accurate installation of wood-look planks, geometric tiles, and architectural wall cladding across living areas, corridors, and facades.",
+        "imageAlt": "Oversized matte porcelain flooring laid with tight geometric precision in a commercial lobby",
+        "specs": [
+          "Symmetrical layout planning minimizing off-cuts and awkward slivers",
+          "Flush-recessed or precision-aligned skirting baseboards",
+          "Concealed perimeter expansion joints across wide floor spans"
+        ]
+      },
+      {
+        "id": "bathroomsKitchens",
+        "code": "03",
+        "title": "Luxury Bathrooms & Modern Kitchens",
+        "description": "Hotel-grade walk-in showers, illuminated recessed niches, porcelain waterfall islands, and heat-resistant seamless backsplashes.",
+        "imageAlt": "Bespoke modern bathroom clad in large-format porcelain with illuminated mitered niche",
+        "specs": [
+          "Laser-calibrated drainage slopes toward linear shower channels",
+          "Multi-coat liquid waterproofing prior to adhesive setting",
+          "Mold-resistant, non-porous epoxy grouting in wet zones"
+        ]
+      },
+      {
+        "id": "stairsMiter",
+        "code": "04",
+        "title": "Staircases & 45° Chamfered Edges",
+        "description": "Architectural floating and concrete staircases clad in porcelain with mitered riser-to-tread returns and recessed LED channel detailing.",
+        "imageAlt": "Floating contemporary staircase clad in honed porcelain with 45-degree mitered edges and LED lighting",
+        "specs": [
+          "Water-cooled diamond miter cutting for chip-free sharp seams",
+          "Structural two-part epoxy reinforcement behind mitered noses",
+          "Clean mitered door jambs and window reveals without trim strips"
+        ]
+      },
+      {
+        "id": "surfacePrep",
+        "code": "05",
+        "title": "Surface Preparation & Substrate Leveling",
+        "description": "Lasting porcelain begins beneath the tile. We prepare substrates with laser screed leveling, self-leveling compounds, and bonding primers.",
+        "imageAlt": "Laser leveling verification on substrate prior to porcelain slab installation",
+        "specs": [
+          "Digital laser flatness audit and concrete deviation correction",
+          "Crack isolation and primer application prior to mortar bonding",
+          "Tailored notched-trowel sizing to eliminate hollow spots"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Executed Portfolio",
+    "title": "Eslamóvić Project Gallery",
+    "subtitle": "Filter completed residential and commercial works by category and inspect photos or site motion reels in full detail.",
+    "filters": {
+      "all": "All Works",
+      "porcelain": "Porcelain Slabs",
+      "bathrooms": "Bathrooms",
+      "living": "Living Areas",
+      "commercial": "Commercial"
+    },
+    "mediaBadges": {
+      "photo": "Photo",
+      "video": "Video"
+    },
+    "openLightbox": "Inspect Project",
+    "closeLightbox": "Close gallery modal",
+    "previousItem": "Previous project",
+    "nextItem": "Next project",
+    "emptyState": "No projects currently match this category.",
+    "items": {
+      "calacattaVilla": {
+        "title": "Villa Reception — Book-Matched Calacatta Slabs",
+        "location": "Fifth Settlement • New Cairo",
+        "description": "120×240 cm floor and feature-wall porcelain slabs installed to 0.0 mm lippage with color-matched grouting.",
+        "alt": "Luxury villa reception clad in large-format Calacatta porcelain floor and wall slabs"
+      },
+      "slateSpaBath": {
+        "title": "Master Spa Bathroom — 45° Miter & Recessed Niche",
+        "location": "Sheikh Zayed",
+        "description": "Large-format slate and travertine porcelain installation featuring linear drains and illuminated shower niches.",
+        "alt": "Luxury modern bathroom featuring mitered porcelain slabs and illuminated shower niche"
+      },
+      "waterfallKitchen": {
+        "title": "Modern Kitchen — Seamless Porcelain Waterfall Island",
+        "location": "Madinaty",
+        "description": "160×320 cm slab fabrication and installation wrapping the island waterfall edge and full-height backsplash.",
+        "alt": "Luxury kitchen featuring a veined porcelain waterfall island and seamless backsplash"
+      },
+      "miteredStaircase": {
+        "title": "Cantilevered Staircase — Mitered Porcelain & LED",
+        "location": "New Cairo",
+        "description": "Custom 45-degree mitered stair treads reinforced with structural epoxy and under-tread LED recesses.",
+        "alt": "Floating modern staircase clad in porcelain slabs with recessed LED step lighting"
+      },
+      "boutiqueLobby": {
+        "title": "Commercial Boutique Lobby — Matte Slate Porcelain",
+        "location": "New Administrative Capital",
+        "description": "120×120 cm heavy-traffic porcelain flooring with deformable mortar and commercial epoxy joints.",
+        "alt": "Commercial boutique lobby with oversized matte slate porcelain floor tiles"
+      },
+      "precisionLaserFloor": {
+        "title": "Laser Calibration & Leveling Clip Execution",
+        "location": "Maadi • Cairo",
+        "description": "Active installation detail demonstrating green crosshair laser alignment and precision leveling clips.",
+        "alt": "Close-up of porcelain slab installation with leveling clips and green laser line"
+      },
+      "suiteWalkthroughReel": {
+        "title": "Final Handover Reel — Luxury Living Suite",
+        "location": "New Cairo",
+        "description": "Short walkthrough showcasing continuous surface reflection and tight joint uniformity upon handover.",
+        "alt": "Video preview of luxury living suite finished with large-format porcelain"
+      },
+      "terraceSlabsReel": {
+        "title": "Site Reel — Open Living & Terrace Transition",
+        "location": "North Coast",
+        "description": "Interior-to-terrace porcelain installation engineered with waterproofing membranes and drainage slopes.",
+        "alt": "Video preview of open interior and terrace porcelain flooring transition"
+      }
+    }
+  },
+  "about": {
+    "eyebrow": "Our Story & Standards",
+    "title": "Installation Engineering Before Material Beauty",
+    "subtitle": "At Eslamóvić — Porcelain Installation, we believe even the finest Italian or Spanish slab fails if installed without calibrated tools and disciplined surface prep.",
+    "storyTitle": "Dedicated Specialists in Modern Porcelain & Slabs",
+    "storyParagraphs": [
+      "Eslamóvić was established to raise the bar beyond conventional tiling crews. Our focus is dedicated strictly to the demands of modern porcelain and extra-large slabs that require millimeter tolerances and specialized bonding chemistry.",
+      "We partner directly with homeowners, architects, and interior design studios to bring architectural drawings to life exactly as specified—aligned veins, crisp 45-degree miters, and balanced joint symmetry in every room."
+    ],
+    "imageAlt": "Precision architectural craft in cutting and leveling large-format porcelain slabs",
+    "workflowTitle": "Our 5-Step Execution Workflow",
+    "workflowSubtitle": "A disciplined field process from initial laser survey to final handover",
+    "workflowSteps": [
+      {
+        "step": "01",
+        "title": "Site Survey & Laser Mapping",
+        "description": "Auditing substrate flatness, plumbing rough-ins, waterproofing readiness, and tile dimensions against design drawings."
+      },
+      {
+        "step": "02",
+        "title": "Symmetrical Layout Planning",
+        "description": "Establishing primary laser axes and datum lines to ensure balanced cuts and eliminate narrow edge slivers at doorways."
+      },
+      {
+        "step": "03",
+        "title": "Substrate Prep & Certified Adhesives",
+        "description": "Applying bonding primers and deformable C2TE S1 mortar via double-buttering for 100% void-free adhesion."
+      },
+      {
+        "step": "04",
+        "title": "Precision Setting & Wet Mitering",
+        "description": "Setting slabs with mechanical leveling clips and executing water-cooled diamond 45° cuts without edge chipping."
+      },
+      {
+        "step": "05",
+        "title": "Epoxy Grouting & Clean Handover",
+        "description": "Filling hairline joints with stain-proof grout, deep-cleaning all surfaces, and conducting a final joint inspection."
+      }
+    ],
+    "guaranteesTitle": "Quality Guarantees & Handover Commitment",
+    "guarantees": [
+      {
+        "title": "Zero Hollow Spots",
+        "description": "Full acoustic and mechanical verification after curing to confirm complete adhesive transfer beneath every slab."
+      },
+      {
+        "title": "Disciplined Project Timelines",
+        "description": "Clear execution schedules with milestone check-ins coordinated seamlessly alongside site engineers."
+      },
+      {
+        "title": "Protected Finishes & Clean Sites",
+        "description": "Careful masking of neighboring carpentry, aluminum frames, and sanitary fixtures through final handover."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Book Inspection or Quote",
+    "title": "Contact Eslamóvić — Porcelain Installation",
+    "subtitle": "Share your project area and location, and our team will coordinate an engineering inspection and detailed installation quote.",
+    "directChannelsTitle": "Direct Contact Channels",
+    "whatsappCardTitle": "Direct WhatsApp (Fastest Response)",
+    "whatsappCardDesc": "Send site photos or architectural plans for immediate guidance.",
+    "whatsappButton": "Open WhatsApp Chat",
+    "callCardTitle": "Direct Phone Line",
+    "callCardDesc": "Available daily for inspection scheduling and technical inquiries.",
+    "callButton": "Call 01555847990",
+    "facebookCardTitle": "Follow Ongoing Sites on Facebook",
+    "facebookCardDesc": "Daily progress photos and installation reels from active sites.",
+    "facebookButton": "Visit Facebook Page",
+    "formTitle": "Inspection & Quote Request Form",
+    "formSubtitle": "Fill in your project details below to generate a structured inspection brief directly in WhatsApp.",
+    "fields": {
+      "name": "Full Name",
+      "namePlaceholder": "e.g., Eng. Ahmed Mahmoud",
+      "phone": "Phone / WhatsApp Number",
+      "phonePlaceholder": "01xxxxxxxxx",
+      "city": "City / District",
+      "cityPlaceholder": "e.g., New Cairo / Sheikh Zayed",
+      "service": "Required Scope",
+      "area": "Estimated Area (m²)",
+      "areaPlaceholder": "e.g., 180 m²",
+      "notes": "Project Notes (Slab size, site stage...)",
+      "notesPlaceholder": "e.g., 120×240 porcelain slabs for reception and two bathrooms..."
+    },
+    "serviceOptions": {
+      "slabs": "Large-Format Porcelain Slabs",
+      "floors": "Porcelain / Ceramic Floors & Walls",
+      "bathrooms": "Luxury Bathrooms & Kitchens",
+      "stairs": "Staircases & 45° Mitered Edges",
+      "full": "Full Apartment / Villa Turnkey Tiling"
+    },
+    "submitButton": "Send Inspection Request via WhatsApp",
+    "validationError": "Please enter at least your name and phone number.",
+    "submittedNotice": "Inspection brief prepared! If WhatsApp did not open automatically, please click the Direct WhatsApp button.",
+    "whatsappFormPrefix": "New Site Inspection Request:"
+  }
+}
